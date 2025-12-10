@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best MMA Gym & Training Utah | Absolute MMA - West Jordan (Premium)</title>
+    <meta name="description" content="Absolute MMA is one of Utah's best MMA gyms training students of all levels in Brazilian Jiu Jitsu, Muay Thai, Kickboxing, Judo, Wrestling, and more.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-yellow': '#FDB913',
+                        'brand-dark': '#000000',
+                        'brand-gray': '#2d2d2d',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Smooth scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Custom animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes countUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Smooth transitions for interactive elements */
+        .smooth-hover {
+            transition: all 0.3s ease;
+        }
+        
+        /* Hero gradient overlay */
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.85) 0%, rgba(253, 185, 19, 0.7) 100%);
+        }
+        
+        /* Card hover effects */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Mobile menu transition */
+        .mobile-menu {
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+        
+        /* Button pulse effect */
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .btn-pulse:hover {
+            animation: pulse 1s infinite;
+        }
+        
+        /* Stats counter animation */
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+        
+        /* Parallax effect */
+        .parallax {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        /* Image zoom on hover */
+        .image-zoom-container {
+            overflow: hidden;
+        }
+        
+        .image-zoom {
+            transition: transform 0.5s ease;
+        }
+        
+        .image-zoom-container:hover .image-zoom {
+            transform: scale(1.1);
+        }
+        
+        /* Floating animation for badge */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        /* Progress bar animation */
+        @keyframes progressBar {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        
+        .progress-bar {
+            height: 4px;
+            background: linear-gradient(90deg, #FDB913 0%, #FFD700 100%);
+        }
+        
+        /* Glow effect */
+        .glow {
+            box-shadow: 0 0 20px rgba(253, 185, 19, 0.3);
+        }
+        
+        /* Video background overlay */
+        .video-overlay {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.8) 0%, rgba(253, 185, 19, 0.6) 100%);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased bg-white text-gray-900">
+
+    <!-- Fixed Header Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white shadow-md transition-all duration-300" id="header">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <a href="#hero" class="flex items-center smooth-hover hover:opacity-80">
+                    <img src="https://absolutemma.com/wp-content/uploads/2021/05/absolute-logos-175x109-1.png" alt="Absolute MMA" class="h-16 w-auto">
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="#programs" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium">Programs</a>
+                    <a href="#about" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium">About Us</a>
+                    <a href="#schedule" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium">Schedule</a>
+                    <a href="#instructors" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium">Instructors</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium">Testimonials</a>
+                    <a href="#contact" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium">Contact</a>
+                </nav>
+                
+                <!-- CTA Button -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="tel:8012551166" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium">801.255.1166</a>
+                    <a href="#free-trial" class="bg-brand-yellow text-white px-6 py-3 rounded-lg font-semibold smooth-hover hover:bg-yellow-500 btn-pulse glow">FREE TRIAL</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-700 hover:text-brand-yellow smooth-hover">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="lg:hidden mobile-menu absolute top-full left-0 right-0 bg-white shadow-lg transform -translate-y-full opacity-0 pointer-events-none">
+            <nav class="flex flex-col p-4 space-y-4">
+                <a href="#programs" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium py-2 border-b">Programs</a>
+                <a href="#about" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium py-2 border-b">About Us</a>
+                <a href="#schedule" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium py-2 border-b">Schedule</a>
+                <a href="#instructors" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium py-2 border-b">Instructors</a>
+                <a href="#testimonials" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium py-2 border-b">Testimonials</a>
+                <a href="#contact" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium py-2 border-b">Contact</a>
+                <a href="tel:8012551166" class="text-gray-700 hover:text-brand-yellow smooth-hover font-medium py-2 border-b">801.255.1166</a>
+                <a href="#free-trial" class="bg-brand-yellow text-white px-6 py-3 rounded-lg font-semibold smooth-hover hover:bg-yellow-500 text-center">FREE TRIAL</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Video Background Option -->
+    <section id="hero" class="relative h-screen flex items-center justify-center pt-20">
+        <!-- Background Image/Video with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <!-- NOTE: For video background, uncomment below and replace with actual video URL -->
+            <!-- <video autoplay muted loop playsinline class="w-full h-full object-cover">
+                <source src="hero-video.mp4" type="video/mp4">
+            </video> -->
+            <img src="https://absolutemma.com/wp-content/uploads/2024/02/cropped-IMG_4385-copy-1-scaled-1.jpg" alt="Absolute MMA Gym" class="w-full h-full object-cover">
+            <div class="absolute inset-0 video-overlay"></div>
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-10 container mx-auto px-4 text-center text-white">
+            <!-- Badge/Tagline -->
+            <div class="inline-block mb-6 animate-on-scroll float-animation">
+                <span class="bg-brand-yellow px-6 py-2 rounded-full text-sm font-bold uppercase tracking-wider">
+                    "Best Martial Arts Gym in Utah"
+                </span>
+            </div>
+            
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 animate-on-scroll leading-tight">
+                Best MMA Gym in Utah
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto animate-on-scroll" style="animation-delay: 0.2s;">
+                Training students and athletes of all levels – from beginners to professionals – in Brazilian Jiu Jitsu, Muay Thai, Wrestling, and more.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-on-scroll" style="animation-delay: 0.4s;">
+                <a href="#free-trial" class="bg-brand-yellow text-white px-8 py-4 rounded-lg text-lg font-semibold smooth-hover hover:bg-yellow-500 btn-pulse glow inline-block w-full sm:w-auto">Start Your Free Trial</a>
+                <a href="#programs" class="bg-white text-brand-dark px-8 py-4 rounded-lg text-lg font-semibold smooth-hover hover:bg-gray-100 inline-block w-full sm:w-auto">View Our Classes</a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Stats Section (NEW PREMIUM FEATURE) -->
+    <section class="py-16 bg-brand-yellow text-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="animate-on-scroll">
+                    <div class="text-5xl font-bold mb-2 stat-number" data-target="30">0</div>
+                    <div class="text-sm uppercase tracking-wider opacity-90">Years Experience</div>
+                </div>
+                <div class="animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="text-5xl font-bold mb-2 stat-number" data-target="40">0</div>
+                    <div class="text-sm uppercase tracking-wider opacity-90">Classes Per Week</div>
+                </div>
+                <div class="animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="text-5xl font-bold mb-2 stat-number" data-target="500">0</div>
+                    <div class="text-sm uppercase tracking-wider opacity-90">Active Members</div>
+                </div>
+                <div class="animate-on-scroll" style="animation-delay: 0.3s;">
+                    <div class="text-5xl font-bold mb-2">⭐⭐⭐⭐⭐</div>
+                    <div class="text-sm uppercase tracking-wider opacity-90">5-Star Rated</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section (Enhanced with image zoom) -->
+    <section id="programs" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-brand-dark">Our MMA Classes in Utah</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">World-class instruction in multiple martial arts disciplines for all skill levels</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- BJJ Card with Image Zoom -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover animate-on-scroll">
+                    <div class="image-zoom-container h-64">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/05/1-1.png" alt="Brazilian Jiu Jitsu" class="image-zoom w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 text-brand-dark">Brazilian Jiu Jitsu</h3>
+                        <p class="text-gray-600 mb-4">Brazilian Jiu Jitsu, or BJJ, is a form of self-defense using leverage and technique to first survive, then counter your opponent.</p>
+                        <a href="https://absolutemma.com/brazilian-jiu-jitsu/" class="text-brand-yellow font-semibold smooth-hover hover:text-yellow-600 inline-flex items-center">
+                            Learn More 
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Muay Thai Card -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="image-zoom-container h-64">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/05/5.png" alt="Muay Thai" class="image-zoom w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 text-brand-dark">Muay Thai</h3>
+                        <p class="text-gray-600 mb-4">In the USA we call it kickboxing, but Muay Thai uses stand-up striking, punching, kicks, knees, elbows, and various clinching techniques.</p>
+                        <a href="https://absolutemma.com/muay-thai/" class="text-brand-yellow font-semibold smooth-hover hover:text-yellow-600 inline-flex items-center">
+                            Learn More 
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Judo Card -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="image-zoom-container h-64">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/05/3.png" alt="Judo" class="image-zoom w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 text-brand-dark">Judo</h3>
+                        <p class="text-gray-600 mb-4">Judo is categorized as a modern martial art, which is now a combat and Olympic sport. It was created as a physical, mental, and moral pedagogy in Japan.</p>
+                        <a href="https://absolutemma.com/judo/" class="text-brand-yellow font-semibold smooth-hover hover:text-yellow-600 inline-flex items-center">
+                            Learn More 
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Wrestling Card -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover animate-on-scroll" style="animation-delay: 0.3s;">
+                    <div class="image-zoom-container h-64">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/05/6.png" alt="Wrestling" class="image-zoom w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 text-brand-dark">Wrestling</h3>
+                        <p class="text-gray-600 mb-4">Our wrestling program is built around competition in mixed martial arts and sport Jiu Jitsu. We emphasize takedowns and positions of control.</p>
+                        <a href="https://absolutemma.com/wrestling/" class="text-brand-yellow font-semibold smooth-hover hover:text-yellow-600 inline-flex items-center">
+                            Learn More 
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Fitness Card -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover animate-on-scroll" style="animation-delay: 0.4s;">
+                    <div class="image-zoom-container h-64">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/05/4.png" alt="Fitness and Conditioning" class="image-zoom w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 text-brand-dark">Fitness & Conditioning</h3>
+                        <p class="text-gray-600 mb-4">Absolute MMA offers fitness training classes that incorporate teachings from MMA disciplines. Get ready for the workout of your life.</p>
+                        <a href="https://absolutemma.com/classes/" class="text-brand-yellow font-semibold smooth-hover hover:text-yellow-600 inline-flex items-center">
+                            Learn More 
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- All Styles Card -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover animate-on-scroll" style="animation-delay: 0.5s;">
+                    <div class="image-zoom-container h-64">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/05/2-1.png" alt="All Other Styles" class="image-zoom w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-3 text-brand-dark">All Other Styles</h3>
+                        <p class="text-gray-600 mb-4">We offer many more styles including boxing, grappling, submission wrestling, and more.</p>
+                        <a href="https://absolutemma.com/classes/" class="text-brand-yellow font-semibold smooth-hover hover:text-yellow-600 inline-flex items-center">
+                            Learn More 
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Who We Are Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll">
+                    <img src="https://absolutemma.com/wp-content/uploads/2020/03/Absolute-MMA-Classes-and-Training-in-West-Jordan-UT-Owner-Rob-Handley-with-Student.jpg" alt="Owner Rob Handley with Student" class="rounded-xl shadow-2xl">
+                </div>
+                <div class="animate-on-scroll">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 text-brand-dark">Who We Are</h2>
+                    <p class="text-gray-600 text-lg mb-6">
+                        Absolute MMA is one of Utah's best MMA gyms and trains students and athletes of all levels including beginners, hobbyists, fitness enthusiasts, amateur and professional Mixed Martial Arts fighters as well as many others.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-6">
+                        Often referred to as the "Little gym with big talent". What makes us different from other MMA gyms? Our well-balanced program! Our MMA training workouts and MMA strength training is second to none.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-8">
+                        We teach beginning to advanced classes in Brazilian Jiu Jitsu, Kickboxing, Muay Thai, Boxing, Wrestling, and MMA Training Workouts.
+                    </p>
+                    <a href="https://absolutemma.com/about/" class="bg-brand-yellow text-white px-8 py-4 rounded-lg text-lg font-semibold smooth-hover hover:bg-yellow-500 inline-block glow">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="py-20 bg-brand-dark text-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Why Choose Absolute MMA?</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">What sets us apart from other martial arts gyms in Utah</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center animate-on-scroll">
+                    <div class="bg-brand-yellow w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 glow">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">World Class Facility</h3>
+                    <p class="text-gray-300">40+ classes per week with world-class trainers. Your membership gives you access to any class, at any time.</p>
+                </div>
+                
+                <div class="text-center animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="bg-brand-yellow w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 glow">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Prime Location</h3>
+                    <p class="text-gray-300">Centrally located in the Salt Lake Valley, just minutes off I-15 and I-215. Easy access from anywhere in the valley.</p>
+                </div>
+                
+                <div class="text-center animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="bg-brand-yellow w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 glow">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Inclusive Community</h3>
+                    <p class="text-gray-300">An inclusive environment where families train alongside amateur and professional fighters. All skill levels welcome.</p>
+                </div>
+                
+                <div class="text-center animate-on-scroll" style="animation-delay: 0.3s;">
+                    <div class="bg-brand-yellow w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 glow">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Proven Results</h3>
+                    <p class="text-gray-300">Decades of experience creating well-rounded martial artists who challenge themselves physically, mentally, and spiritually.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructors Section -->
+    <section id="instructors" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-brand-dark">Our Instructors</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Learn from world-class trainers with decades of experience</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Rob Handley -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover animate-on-scroll">
+                    <div class="image-zoom-container h-80">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/03/rob-sq.jpg" alt="Rob Handley" class="image-zoom w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-brand-dark">Rob Handley</h3>
+                        <p class="text-brand-yellow font-semibold mb-4">Owner & Head Trainer</p>
+                        <p class="text-gray-600 mb-4">
+                            Owner and Head Coach with nearly 30 years of experience in martial arts. IBJJF certified black belt, USA Judo black belt, Taekwondo black belt, and Senior Muay Thai Instructor.
+                        </p>
+                        <p class="text-gray-600">
+                            Vast experience in teaching MMA, MMA training workouts, and MMA strength training makes him one of the best coaches in Utah.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Flavio Behring -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="image-zoom-container h-80">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/03/flavio-sq-2-scaled.jpg" alt="Flavio Behring" class="image-zoom w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-brand-dark">Flavio Behring</h3>
+                        <p class="text-brand-yellow font-semibold mb-4">Grandmaster</p>
+                        <p class="text-gray-600 mb-4">
+                            One of the most decorated and prestigious Brazilian Jiu Jitsu artists in the world. A 9th degree Red belt who started training at age 10.
+                        </p>
+                        <p class="text-gray-600">
+                            Rob is the head coach and leader of the Flavio Behring Jiu Jitsu USA team.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 animate-on-scroll">
+                <a href="https://absolutemma.com/team/" class="bg-brand-yellow text-white px-8 py-4 rounded-lg text-lg font-semibold smooth-hover hover:bg-yellow-500 inline-block glow">Meet Our Full Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-12 animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-brand-dark">Class Schedule</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">40+ classes per week with flexible scheduling. Your membership gives you access to any class, at any time.</p>
+                <a href="https://absolutemma.com/schedule/" class="bg-brand-yellow text-white px-8 py-4 rounded-lg text-lg font-semibold smooth-hover hover:bg-yellow-500 inline-block glow">View Full Schedule</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section (Enhanced with better spacing) -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-brand-dark">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Hear from our students and their families</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 card-hover animate-on-scroll">
+                    <div class="flex items-center mb-4">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/03/Dawn-Client-Testimonial-Absolute-MMA.png" alt="Dawn McAllister" class="w-16 h-16 rounded-full mr-4 object-cover">
+                        <div>
+                            <h4 class="font-bold text-brand-dark">Dawn McAllister</h4>
+                            <p class="text-gray-600 text-sm">Parent of Student</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <span class="text-yellow-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-gray-600">
+                        "The quality of people you find here is exceptional. I speak first of the professors and next of our peers. The love for this craft is evident and encouraged in everyone who comes over the threshold."
+                    </p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 card-hover animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="flex items-center mb-4">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/03/Candace-Happy-Client.png" alt="Candace Idle" class="w-16 h-16 rounded-full mr-4 object-cover">
+                        <div>
+                            <h4 class="font-bold text-brand-dark">Candace Idle</h4>
+                            <p class="text-gray-600 text-sm">MMA Gym Member</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <span class="text-yellow-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-gray-600">
+                        "Amazing gym! Best people (family) and instruction out there. I don't have enough wonderful things to say about Absolute MMA in Utah!"
+                    </p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-xl shadow-lg p-8 card-hover animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="flex items-center mb-4">
+                        <img src="https://absolutemma.com/wp-content/uploads/2020/03/Bret-Gold-Client-Testimonial-Absolute-MMA.png" alt="Bret Gold" class="w-16 h-16 rounded-full mr-4 object-cover">
+                        <div>
+                            <h4 class="font-bold text-brand-dark">Bret Gold</h4>
+                            <p class="text-gray-600 text-sm">MMA Gym Member</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <span class="text-yellow-400 text-lg">★★★★★</span>
+                    </div>
+                    <p class="text-gray-600">
+                        "You're not going to find a better gym to learn self defense in the United States. The staff are very capable and adapt well to each learning style. It's a home away from home for me. 5 stars all the way (six if it was possible)."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Trial CTA Section -->
+    <section id="free-trial" class="py-20 bg-brand-yellow text-white">
+        <div class="container mx-auto px-4 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">One-Week FREE Trial</h2>
+                <p class="text-xl mb-8">
+                    For a limited time we are offering a one-week free trial to new students. Come see what everyone is talking about!
+                </p>
+                <a href="https://absolutemma.com/free-trial/" class="bg-white text-brand-yellow px-8 py-4 rounded-lg text-lg font-semibold smooth-hover hover:bg-gray-100 inline-block btn-pulse">Start Your Free Trial Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-brand-dark">Contact Absolute MMA</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Visit us, call us, or send us a message. We're happy to give you a tour!</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="animate-on-scroll">
+                    <div class="bg-gray-50 rounded-xl p-8 mb-8">
+                        <h3 class="text-2xl font-bold mb-6 text-brand-dark">Get In Touch</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-brand-yellow text-white p-3 rounded-lg mr-4">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-brand-dark">Phone</p>
+                                    <a href="tel:8012551166" class="text-gray-600 hover:text-brand-yellow smooth-hover">801.255.1166</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-brand-yellow text-white p-3 rounded-lg mr-4">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-brand-dark">Email</p>
+                                    <a href="mailto:absolutemma@gmail.com" class="text-gray-600 hover:text-brand-yellow smooth-hover">absolutemma@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-brand-yellow text-white p-3 rounded-lg mr-4">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-brand-dark">Address</p>
+                                    <p class="text-gray-600">1338 W 7800 S<br>West Jordan, UT 84088</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Location Info -->
+                    <div class="bg-brand-dark text-white rounded-xl p-8">
+                        <h3 class="text-xl font-bold mb-4">Convenient Location</h3>
+                        <p class="text-gray-300">
+                            We are centrally located in the Salt Lake Valley, just a few minutes off of I-15 and I-215 at the 7200 south exit, a block west of Gardner Village on 7800 South.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="animate-on-scroll" style="animation-delay: 0.2s;">
+                    <form class="bg-gray-50 rounded-xl p-8" action="https://absolutemma.com" method="POST">
+                        <h3 class="text-2xl font-bold mb-6 text-brand-dark">Send Us a Message</h3>
+                        
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-700 font-semibold mb-2">Your Name (required)</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-yellow focus:ring-2 focus:ring-brand-yellow focus:outline-none smooth-hover">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-semibold mb-2">Your Email (required)</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-yellow focus:ring-2 focus:ring-brand-yellow focus:outline-none smooth-hover">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="phone" class="block text-gray-700 font-semibold mb-2">Your Phone (required)</label>
+                            <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-yellow focus:ring-2 focus:ring-brand-yellow focus:outline-none smooth-hover">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="lesson-type" class="block text-gray-700 font-semibold mb-2">Type of Lesson</label>
+                            <select id="lesson-type" name="lesson-type" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-yellow focus:ring-2 focus:ring-brand-yellow focus:outline-none smooth-hover">
+                                <option>Group</option>
+                                <option>Private</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-semibold mb-2">Tell Us About Yourself & What We Can Do for You</label>
+                            <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-brand-yellow focus:ring-2 focus:ring-brand-yellow focus:outline-none smooth-hover"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-brand-yellow text-white px-8 py-4 rounded-lg text-lg font-semibold smooth-hover hover:bg-yellow-500 btn-pulse glow">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white py-12">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-8">
+                <!-- About -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">About Absolute MMA</h3>
+                    <p class="text-gray-400 mb-4">
+                        One of Utah's best MMA gyms training students of all levels in Brazilian Jiu Jitsu, Muay Thai, Wrestling, and more.
+                    </p>
+                    <a href="https://absolutemma.com/about/" class="text-brand-yellow hover:text-yellow-400 smooth-hover font-semibold">Learn More About Us →</a>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="https://absolutemma.com/classes/" class="text-gray-400 hover:text-brand-yellow smooth-hover">Classes</a></li>
+                        <li><a href="https://absolutemma.com/schedule/" class="text-gray-400 hover:text-brand-yellow smooth-hover">Schedule</a></li>
+                        <li><a href="https://absolutemma.com/membership/" class="text-gray-400 hover:text-brand-yellow smooth-hover">Membership</a></li>
+                        <li><a href="https://absolutemma.com/faqs/" class="text-gray-400 hover:text-brand-yellow smooth-hover">FAQ's</a></li>
+                        <li><a href="https://absolutemma.com/blog/" class="text-gray-400 hover:text-brand-yellow smooth-hover">Blog</a></li>
+                        <li><a href="https://absolutemma.com/free-trial/" class="text-gray-400 hover:text-brand-yellow smooth-hover">Free Trial</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li>
+                            <a href="tel:8012551166" class="hover:text-brand-yellow smooth-hover">Phone: (801) 255-1166</a>
+                        </li>
+                        <li>
+                            <a href="mailto:absolutemma@gmail.com" class="hover:text-brand-yellow smooth-hover">Email: absolutemma@gmail.com</a>
+                        </li>
+                        <li>
+                            1338 W 7800 S<br>
+                            West Jordan, UT 84088
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Partners -->
+            <div class="border-t border-gray-700 pt-8 mb-8">
+                <h3 class="text-xl font-bold mb-6 text-center">Our Partners</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center">
+                    <img src="https://absolutemma.com/wp-content/uploads/2021/05/wedefy.jpg" alt="We Defy Foundation" class="h-16 object-contain opacity-70 hover:opacity-100 smooth-hover">
+                    <img src="https://absolutemma.com/wp-content/uploads/2021/05/mission22-1.jpg" alt="Mission 22" class="h-16 object-contain opacity-70 hover:opacity-100 smooth-hover">
+                    <img src="https://absolutemma.com/wp-content/uploads/2021/05/AdoptACopLogo_180x.jpg" alt="Adopt a Cop" class="h-16 object-contain opacity-70 hover:opacity-100 smooth-hover">
+                    <img src="https://absolutemma.com/wp-content/uploads/2022/01/invictus.jpg" alt="Invictus" class="h-16 object-contain opacity-70 hover:opacity-100 smooth-hover">
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>Copyright © 2025 Absolute MMA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Animations and Interactions -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            const isOpen = !mobileMenu.classList.contains('pointer-events-none');
+            
+            if (isOpen) {
+                mobileMenu.classList.add('pointer-events-none');
+                mobileMenu.style.transform = 'translateY(-100%)';
+                mobileMenu.style.opacity = '0';
+            } else {
+                mobileMenu.classList.remove('pointer-events-none');
+                mobileMenu.style.transform = 'translateY(0)';
+                mobileMenu.style.opacity = '1';
+            }
+        });
+        
+        // Close mobile menu when clicking links
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('pointer-events-none');
+                mobileMenu.style.transform = 'translateY(-100%)';
+                mobileMenu.style.opacity = '0';
+            });
+        });
+        
+        // Scroll reveal animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all elements with animate-on-scroll class
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Stats counter animation
+        const statNumbers = document.querySelectorAll('.stat-number');
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
+                    const target = parseInt(entry.target.getAttribute('data-target'));
+                    const duration = 2000;
+                    const step = target / (duration / 16);
+                    let current = 0;
+                    
+                    const timer = setInterval(() => {
+                        current += step;
+                        if (current >= target) {
+                            entry.target.textContent = target + (target === 40 ? '+' : '');
+                            clearInterval(timer);
+                            entry.target.classList.add('counted');
+                        } else {
+                            entry.target.textContent = Math.floor(current);
+                        }
+                    }, 16);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        statNumbers.forEach(stat => {
+            if (stat.hasAttribute('data-target')) {
+                statsObserver.observe(stat);
+            }
+        });
+        
+        // Header shadow on scroll
+        const header = document.getElementById('header');
+        let lastScroll = 0;
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 50) {
+                header.classList.add('shadow-lg');
+            } else {
+                header.classList.remove('shadow-lg');
+            }
+            
+            lastScroll = currentScroll;
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
